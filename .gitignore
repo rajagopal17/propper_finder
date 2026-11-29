@@ -3,3 +3,5 @@
 
 # scraper output
 *.db
+*.env
+*.csv
