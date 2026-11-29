@@ -9,12 +9,12 @@ dist/
 # local SQLite CLI tools
 /sqlite/
 
+# scraper output
 *.db
-<<<<<<< HEAD
-*.env
-=======
 *.db-wal
 *.db-shm
 logs/*.log
->>>>>>> 9060fc77a61ec77daf51b74604a7d49a1a0f10ce
 *.csv
+
+# secrets
+*.env
